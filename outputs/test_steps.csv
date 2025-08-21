@@ -1,0 +1,7 @@
+test_case_id,step_number,action,expected,data
+LOGIN-001,1,Open login page,Login form is visible,
+LOGIN-001,2,Enter valid email and password,Credentials accepted,
+LOGIN-001,3,Click Login,Redirected to account dashboard,
+LOGIN-002,1,Open login page,Login form is visible,
+LOGIN-002,2,Enter valid email and WRONG password,Authentication fails,
+LOGIN-002,3,Click Login,Error message displayed and user stays on page,

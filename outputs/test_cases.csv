@@ -1,0 +1,3 @@
+id,title,requirement_id,type,priority,preconditions,postconditions,tags
+LOGIN-001,Login with valid email and password,US-01,positive,P0,User exists with known credentials,User session active,"smoke,regression"
+LOGIN-002,Login with wrong password shows error,US-01,negative,P0,User exists,No session created,regression
